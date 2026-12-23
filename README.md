@@ -26,7 +26,7 @@ This project demonstrates the core concepts of computer vision and deep learning
 
 ---
 
-## 💻 Code Structure
+## 💻 Code Structure 
 
 ```python
 import tensorflow as tf
