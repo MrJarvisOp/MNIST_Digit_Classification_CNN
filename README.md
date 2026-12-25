@@ -13,7 +13,7 @@ This project demonstrates the core concepts of computer vision and deep learning
 
 ---
 
-## 🛠️ Architecture & Pipeline
+## 🛠️ Architecture & Pipeline 
 
 1. **Input Layer:** Reshaped tensors `(28, 28, 1)` with pixel normalization (`0.0` to `1.0`).
 2. **Convolutional Block 1:** `Conv2D` (32 filters, $3\times3$ kernel, ReLU) + `MaxPooling2D` ($2\times2$).
