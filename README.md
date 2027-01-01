@@ -22,7 +22,7 @@ This project demonstrates the core concepts of computer vision and deep learning
    - `Flatten()` layer to convert 2D maps into 1D vectors.
    - `Dense` layer (128 units, ReLU).
    - `Dropout` (0.3 rate) to prevent overfitting.
-   - Output `Dense` layer (10 units, Softmax activation).
+   - Output `Dense` layer (10 units, Softmax activation). 
 
 ---
 
